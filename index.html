@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini-Notion Clone</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Left Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <h2>Pages</h2>
+         
+      </div>
+
+      <button id="new-page-btn">+ New Page</button>
+
+      <ul id="page-list" class="page-list"> 
+        
+      </ul>
+    </aside>
+
+    <!-- Right Editor Area -->
+    <main class="editor-container">
+      <header class="toolbar">
+        <div class="format-buttons">
+          <!-- 2. Complete the data-command attributes for Italic and Underline -->
+          <button class="tool-btn" data-command="bold"><strong>B</strong></button>
+          <button class="tool-btn" data-command="italic"><em>I</em></button>
+          <button class="tool-btn" data-command="underline"><u>U</u></button>
+          <button class="tool-btn" data-command="strikeThrough"><s>S</s></button>
+        </div>
+      </header>
+
+      <div class="editor-workspace">
+        <!-- 4. Add an <input type="text"> with id="page-title" and placeholder="Untitled Page" -->
+        <input type="text" id="page-title" placeholder="Untitled Page" />
+        <div id="editor-content" class="editor-content" contenteditable="true"></div>
+      </div>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
